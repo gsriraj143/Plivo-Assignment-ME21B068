@@ -1,0 +1,7 @@
+out/model_distilbert/*
+out/model_quick/*
+*.safetensors
+out/model_distilbert/*
+out/model_quick/*
+*.safetensors
+.venv/
